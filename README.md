@@ -1,4 +1,4 @@
-#Interactive A* Pathfinding Visualizer (C++)
+## Interactive A* Pathfinding Visualizer (C++)
 
 An interactive console visualizer for the **A\*** shortest-path algorithm supporting 8-directional movement (including diagonal steps), written in C++ using the Windows API.
 
