@@ -4,8 +4,6 @@ An interactive console visualizer for the **A\*** shortest-path algorithm suppor
 
 It allows placing and removing obstacles in real time and immediately seeing the recalculated optimal path from Start (`S`) to Finish (`F`).
 
-![Demo](docs/demo.gif)
-
 ## Features
 
 - **8-directional A\*** with step costs of `10` (orthogonal) and `14` (diagonal, approximating $10\sqrt{2}$).
